@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cold Works OS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- DESKTOP -->
+    <div class="desktop">
+
+        <!-- TXT ICON -->
+        <div class="icon" ondblclick="openNotepad()">
+            <img src="https://cdn-icons-png.flaticon.com/512/3022/3022256.png">
+            <span>info.txt</span>
+        </div>
+
+    </div>
+
+    <!-- TASKBAR -->
+    <div class="taskbar">
+        <div class="start" onclick="toggleStart()">Start</div>
+        <div class="clock" id="clock"></div>
+    </div>
+
+    <!-- START MENU -->
+    <div class="start-menu" id="startMenu">
+        <div onclick="openYouTube()">YouTube</div>
+        <div onclick="openLink('https://discord.gg/EabcuSEaST')">Discord</div>
+        <div onclick="openLink('https://www.roblox.com/users/2814559067/profile')">Roblox</div>
+    </div>
+
+    <!-- NOTEPAD -->
+    <div class="window" id="notepad">
+        <div class="title-bar">
+            <span>info.txt - Notepad</span>
+            <button onclick="closeWindow('notepad')">X</button>
+        </div>
+        <textarea readonly>
+CW PLAY 
+
+Music Production
+
+Official Music Releases
+https://www.youtube.com/@coldworksofficial/releases
+
+Cold Works Team 
+
+Team Members:
+
+== Owner ==
+Cold Works (CW PLAY)
+
+== Story ==
+senyormirnav
+gen
+
+== Voice Acting ==
+roblox_sigma
+Spamton
+
+== Arts ==
+darkness
+green banana
+
+Current Production Schedule: Music Producer & 3D Animations
+
+Old Production Schedule: Independent Game Development
+
+Social Media Accounts:
+
+== Youtube ==
+https://www.youtube.com/@coldworksofficial/releases
+
+== Roblox ==
+https://www.roblox.com/users/2814559067/profile
+
+== Discord ==
+https://discord.gg/EabcuSEaST
+
+© Cold Works Productions / CW PLAY Music
+    </textarea>
+    </div>
+
+    <!-- YOUTUBE WINDOW -->
+    <div class="window" id="youtube">
+        <div class="title-bar">
+            <span>YouTube</span>
+            <button onclick="closeWindow('youtube')">X</button>
+        </div>
+
+        <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=coldworksofficial"
+                frameborder="0">
+        </iframe>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
